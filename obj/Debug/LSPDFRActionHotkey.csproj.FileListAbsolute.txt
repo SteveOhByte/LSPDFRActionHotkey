@@ -1,0 +1,15 @@
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\LSPDFRActionHotkey.dll.config
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\LSPDFRActionHotkey.dll
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\LSPDFRActionHotkey.pdb
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\LiteConfig.dll
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\LSPD First Response.dll
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\OhPluginEssentials.dll
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\RagePluginHook.dll
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\LSPD First Response.pdb
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\OhPluginEssentials.dll.config
+C:\Dev\GTAV\LSPDFRActionHotkey\bin\Debug\RagePluginHook.xml
+C:\Dev\GTAV\LSPDFRActionHotkey\obj\Debug\LSPDFRActionHotkey.csproj.AssemblyReference.cache
+C:\Dev\GTAV\LSPDFRActionHotkey\obj\Debug\LSPDFRActionHotkey.csproj.CoreCompileInputs.cache
+C:\Dev\GTAV\LSPDFRActionHotkey\obj\Debug\LSPDFRAc.3B12EB4C.Up2Date
+C:\Dev\GTAV\LSPDFRActionHotkey\obj\Debug\LSPDFRActionHotkey.dll
+C:\Dev\GTAV\LSPDFRActionHotkey\obj\Debug\LSPDFRActionHotkey.pdb
